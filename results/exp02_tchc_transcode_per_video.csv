@@ -1,0 +1,13 @@
+video_id,source_id,resolution,condition,repetition,legacy_break_rate,robust_break_rate,robust_tag_bit_error
+src000_authentic,src000,854x480,none,5,0.0,1.0,0.0390625
+src000_authentic,src000,854x480,h264_qp23,5,1.0,1.0,0.37890625
+src000_authentic,src000,854x480,h264_qp28,5,1.0,1.0,0.3984375
+src000_authentic,src000,854x480,h264_qp33,5,1.0,1.0,0.44140625
+src000_authentic,src000,854x480,h265_qp28,5,1.0,1.0,0.33203125
+src000_authentic,src000,854x480,scale_0.75,5,1.0,1.0,0.03125
+src001_authentic,src001,1280x720,none,13,0.0,0.0,0.0
+src001_authentic,src001,1280x720,h264_qp23,13,1.0,0.75,0.25390625
+src001_authentic,src001,1280x720,h264_qp28,13,1.0,1.0,0.32421875
+src001_authentic,src001,1280x720,h264_qp33,13,1.0,1.0,0.34765625
+src001_authentic,src001,1280x720,h265_qp28,13,1.0,0.75,0.36328125
+src001_authentic,src001,1280x720,scale_0.75,13,1.0,0.0,0.0

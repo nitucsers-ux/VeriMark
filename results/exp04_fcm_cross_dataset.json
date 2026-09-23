@@ -1,0 +1,97 @@
+{
+  "config": "compact",
+  "epochs": 8,
+  "parameters": 4833,
+  "groups": {
+    "GroupA": [
+      "src000",
+      "src003",
+      "src006",
+      "src009"
+    ],
+    "GroupB": [
+      "src001",
+      "src004",
+      "src007"
+    ],
+    "GroupC": [
+      "src002",
+      "src005",
+      "src008"
+    ]
+  },
+  "matrix": [
+    {
+      "train_on": "GroupA",
+      "test_on": "GroupA",
+      "in_distribution": true,
+      "auc": 0.6892482154714475,
+      "accuracy": 0.5981941309255079,
+      "n_test_blocks": 886
+    },
+    {
+      "train_on": "GroupA",
+      "test_on": "GroupB",
+      "in_distribution": false,
+      "auc": 0.5963050314465409,
+      "accuracy": 0.7001023541453428,
+      "n_test_blocks": 977
+    },
+    {
+      "train_on": "GroupA",
+      "test_on": "GroupC",
+      "in_distribution": false,
+      "auc": 0.5984948466566113,
+      "accuracy": 0.5304518664047151,
+      "n_test_blocks": 509
+    },
+    {
+      "train_on": "GroupB",
+      "test_on": "GroupA",
+      "in_distribution": false,
+      "auc": 0.529667787184595,
+      "accuracy": 0.5778781038374717,
+      "n_test_blocks": 886
+    },
+    {
+      "train_on": "GroupB",
+      "test_on": "GroupB",
+      "in_distribution": true,
+      "auc": 0.720145944202548,
+      "accuracy": 0.7267144319344934,
+      "n_test_blocks": 977
+    },
+    {
+      "train_on": "GroupB",
+      "test_on": "GroupC",
+      "in_distribution": false,
+      "auc": 0.5982120412267471,
+      "accuracy": 0.4793713163064833,
+      "n_test_blocks": 509
+    },
+    {
+      "train_on": "GroupC",
+      "test_on": "GroupA",
+      "in_distribution": false,
+      "auc": 0.5340046065737052,
+      "accuracy": 0.5530474040632054,
+      "n_test_blocks": 886
+    },
+    {
+      "train_on": "GroupC",
+      "test_on": "GroupB",
+      "in_distribution": false,
+      "auc": 0.5774522254475085,
+      "accuracy": 0.5742067553735927,
+      "n_test_blocks": 977
+    },
+    {
+      "train_on": "GroupC",
+      "test_on": "GroupC",
+      "in_distribution": true,
+      "auc": 0.7108314479638009,
+      "accuracy": 0.6463654223968566,
+      "n_test_blocks": 509
+    }
+  ]
+}

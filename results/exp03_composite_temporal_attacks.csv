@@ -1,0 +1,9 @@
+attack,class,CVR_percent,n_sequences,mean_localisation_error_frames
+insert_1frame,elementary,100.0,3,0.0
+delete_1frame,elementary,100.0,3,0.6666666666666666
+reorder_5frames,elementary,100.0,3,0.0
+speed_1.5x,elementary,100.0,3,0.0
+insert_batch_4,composite,100.0,3,0.0
+delete_consecutive_5,composite,100.0,3,0.0
+speed_plus_reorder,composite,100.0,3,0.0
+delete_plus_insert,composite,100.0,3,0.0

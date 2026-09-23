@@ -1,0 +1,9 @@
+video_id,manipulation,is_manipulated,ber,watermark_tamper_rate,reactive_score,hybrid_score,hybrid_label,provenance,wm_only_pred,reactive_only_pred,hybrid_pred
+src005_authentic,none,False,0.005681818118318915,0.0,0.7685685012218747,0.1152852751832812,authentic,attested,False,True,False
+src005_authentic,swap,True,0.05227272771298885,0.08181818181818182,0.7685685012218747,0.7152852751832812,tampered,attested,True,True,True
+src005_authentic,texture,True,0.05454545468091965,0.08636363636363636,0.7685685012218747,0.7152852751832812,tampered,attested,True,True,True
+src005_authentic,inpaint,True,0.018181818537414074,0.0022727272727272726,0.7679607056788694,0.14246683312455766,authentic,attested,False,True,False
+src009_authentic,none,False,0.028846154920756817,0.02435897435897436,0.7679884547590938,0.40750596052155635,authentic,attested,True,True,False
+src009_authentic,swap,True,0.0634615421295166,0.08717948717948718,0.7697832251004337,0.715467483765065,tampered,attested,True,True,True
+src009_authentic,texture,True,0.06730769574642181,0.08717948717948718,0.7680251869298995,0.7152037780394849,tampered,attested,True,True,True
+src009_authentic,inpaint,True,0.04871794953942299,0.04871794871794872,0.7685781312028044,0.6999021042958051,tampered,attested,True,True,True

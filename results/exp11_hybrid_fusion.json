@@ -1,0 +1,182 @@
+{
+  "leakage_check": {
+    "split_unit": "source_id",
+    "train_sources": [
+      "src008",
+      "src000",
+      "src007",
+      "src001",
+      "src003",
+      "src006"
+    ],
+    "val_sources": [
+      "src002",
+      "src004"
+    ],
+    "test_sources": [
+      "src005",
+      "src009"
+    ],
+    "pairwise_overlap": [],
+    "derivatives_follow_source": true
+  },
+  "reactive_val": {
+    "auc": 0.6661866359447005,
+    "accuracy": 0.6964856230031949,
+    "n": 313
+  },
+  "reactive_test": {
+    "auc": 0.514014175257732,
+    "accuracy": 0.6758620689655173,
+    "n": 290
+  },
+  "reactive_parameters": 4833,
+  "video_level": [
+    {
+      "TDA": 0.8333333333333334,
+      "FPR": 0.5,
+      "tp": 5,
+      "fn": 1,
+      "fp": 1,
+      "tn": 1,
+      "verifier": "watermark_only"
+    },
+    {
+      "TDA": 1.0,
+      "FPR": 1.0,
+      "tp": 6,
+      "fn": 0,
+      "fp": 2,
+      "tn": 0,
+      "verifier": "reactive_only"
+    },
+    {
+      "TDA": 0.8333333333333334,
+      "FPR": 0.0,
+      "tp": 5,
+      "fn": 1,
+      "fp": 0,
+      "tn": 2,
+      "verifier": "hybrid"
+    }
+  ],
+  "auc": {
+    "watermark_only_auc": 0.9166666666666666,
+    "reactive_only_auc": 0.6666666666666666,
+    "hybrid_auc": 0.9166666666666666
+  },
+  "per_video": [
+    {
+      "video_id": "src005_authentic",
+      "manipulation": "none",
+      "is_manipulated": false,
+      "ber": 0.005681818118318915,
+      "watermark_tamper_rate": 0.0,
+      "reactive_score": 0.7685685012218747,
+      "hybrid_score": 0.1152852751832812,
+      "hybrid_label": "authentic",
+      "provenance": "attested",
+      "wm_only_pred": false,
+      "reactive_only_pred": true,
+      "hybrid_pred": false
+    },
+    {
+      "video_id": "src005_authentic",
+      "manipulation": "swap",
+      "is_manipulated": true,
+      "ber": 0.05227272771298885,
+      "watermark_tamper_rate": 0.08181818181818182,
+      "reactive_score": 0.7685685012218747,
+      "hybrid_score": 0.7152852751832812,
+      "hybrid_label": "tampered",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": true
+    },
+    {
+      "video_id": "src005_authentic",
+      "manipulation": "texture",
+      "is_manipulated": true,
+      "ber": 0.05454545468091965,
+      "watermark_tamper_rate": 0.08636363636363636,
+      "reactive_score": 0.7685685012218747,
+      "hybrid_score": 0.7152852751832812,
+      "hybrid_label": "tampered",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": true
+    },
+    {
+      "video_id": "src005_authentic",
+      "manipulation": "inpaint",
+      "is_manipulated": true,
+      "ber": 0.018181818537414074,
+      "watermark_tamper_rate": 0.0022727272727272726,
+      "reactive_score": 0.7679607056788694,
+      "hybrid_score": 0.14246683312455766,
+      "hybrid_label": "authentic",
+      "provenance": "attested",
+      "wm_only_pred": false,
+      "reactive_only_pred": true,
+      "hybrid_pred": false
+    },
+    {
+      "video_id": "src009_authentic",
+      "manipulation": "none",
+      "is_manipulated": false,
+      "ber": 0.028846154920756817,
+      "watermark_tamper_rate": 0.02435897435897436,
+      "reactive_score": 0.7679884547590938,
+      "hybrid_score": 0.40750596052155635,
+      "hybrid_label": "authentic",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": false
+    },
+    {
+      "video_id": "src009_authentic",
+      "manipulation": "swap",
+      "is_manipulated": true,
+      "ber": 0.0634615421295166,
+      "watermark_tamper_rate": 0.08717948717948718,
+      "reactive_score": 0.7697832251004337,
+      "hybrid_score": 0.715467483765065,
+      "hybrid_label": "tampered",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": true
+    },
+    {
+      "video_id": "src009_authentic",
+      "manipulation": "texture",
+      "is_manipulated": true,
+      "ber": 0.06730769574642181,
+      "watermark_tamper_rate": 0.08717948717948718,
+      "reactive_score": 0.7680251869298995,
+      "hybrid_score": 0.7152037780394849,
+      "hybrid_label": "tampered",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": true
+    },
+    {
+      "video_id": "src009_authentic",
+      "manipulation": "inpaint",
+      "is_manipulated": true,
+      "ber": 0.04871794953942299,
+      "watermark_tamper_rate": 0.04871794871794872,
+      "reactive_score": 0.7685781312028044,
+      "hybrid_score": 0.6999021042958051,
+      "hybrid_label": "tampered",
+      "provenance": "attested",
+      "wm_only_pred": true,
+      "reactive_only_pred": true,
+      "hybrid_pred": true
+    }
+  ]
+}

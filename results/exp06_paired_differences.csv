@@ -1,0 +1,3 @@
+metric,comparison,difference,lo,hi,p_value,significant_005,n_pairs
+TDA,with_FCM - no_FCM,0.0,0.0,0.0,1.0,False,30
+FPR,with_FCM - no_FCM,0.0,0.0,0.0,1.0,False,10

@@ -1,0 +1,43 @@
+{
+  "holdout_family": "texture",
+  "seen_families": [
+    "swap",
+    "inpaint"
+  ],
+  "generalisation_gap_auc": 0.10062056737588643,
+  "rows": [
+    {
+      "training": "trained_with_family",
+      "evaluation": "test_texture",
+      "auc": 0.6363031914893617,
+      "accuracy": 0.48951048951048953,
+      "recall_on_malicious": 0.9787234042553191,
+      "n": 143
+    },
+    {
+      "training": "trained_with_family",
+      "evaluation": "test_seen_families",
+      "auc": 0.665719696969697,
+      "accuracy": 0.4768211920529801,
+      "recall_on_malicious": 0.8727272727272727,
+      "n": 151
+    },
+    {
+      "training": "family_held_out",
+      "evaluation": "test_texture",
+      "auc": 0.5356826241134752,
+      "accuracy": 0.6293706293706294,
+      "recall_on_malicious": 0.06382978723404255,
+      "n": 143
+    },
+    {
+      "training": "family_held_out",
+      "evaluation": "test_seen_families",
+      "auc": 0.6850378787878788,
+      "accuracy": 0.6622516556291391,
+      "recall_on_malicious": 0.23636363636363636,
+      "n": 151
+    }
+  ],
+  "split_unit": "source_id"
+}

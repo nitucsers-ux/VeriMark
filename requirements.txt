@@ -1,0 +1,11 @@
+numpy>=1.23
+scipy>=1.9
+PyWavelets>=1.4
+opencv-python-headless>=4.7
+scikit-image>=0.20
+torch>=2.0
+matplotlib>=3.6
+pandas>=1.5
+tqdm>=4.64
+cryptography>=41.0
+pyyaml>=6.0

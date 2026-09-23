@@ -1,0 +1,150 @@
+{
+  "note": "48 bytes/frame accounts only for the TCHC link and nonce. Reference singular-value statistics dominate the true budget.",
+  "tchc_bytes_per_frame": 48,
+  "rows": [
+    {
+      "resolution": "480p",
+      "width": 854,
+      "height": 480,
+      "blocks_per_subband": 390,
+      "reference_values": 780,
+      "ref_precision": "float32",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 3120,
+      "total_bytes_per_frame": 3168,
+      "mb_per_hour_30fps": 342.144
+    },
+    {
+      "resolution": "480p",
+      "width": 854,
+      "height": 480,
+      "blocks_per_subband": 390,
+      "reference_values": 780,
+      "ref_precision": "float16",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 1560,
+      "total_bytes_per_frame": 1608,
+      "mb_per_hour_30fps": 173.664
+    },
+    {
+      "resolution": "480p",
+      "width": 854,
+      "height": 480,
+      "blocks_per_subband": 390,
+      "reference_values": 780,
+      "ref_precision": "int8",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 780,
+      "total_bytes_per_frame": 828,
+      "mb_per_hour_30fps": 89.424
+    },
+    {
+      "resolution": "720p",
+      "width": 1280,
+      "height": 720,
+      "blocks_per_subband": 880,
+      "reference_values": 1760,
+      "ref_precision": "float32",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 7040,
+      "total_bytes_per_frame": 7088,
+      "mb_per_hour_30fps": 765.504
+    },
+    {
+      "resolution": "720p",
+      "width": 1280,
+      "height": 720,
+      "blocks_per_subband": 880,
+      "reference_values": 1760,
+      "ref_precision": "float16",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 3520,
+      "total_bytes_per_frame": 3568,
+      "mb_per_hour_30fps": 385.344
+    },
+    {
+      "resolution": "720p",
+      "width": 1280,
+      "height": 720,
+      "blocks_per_subband": 880,
+      "reference_values": 1760,
+      "ref_precision": "int8",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 1760,
+      "total_bytes_per_frame": 1808,
+      "mb_per_hour_30fps": 195.264
+    },
+    {
+      "resolution": "1080p",
+      "width": 1920,
+      "height": 1080,
+      "blocks_per_subband": 1980,
+      "reference_values": 3960,
+      "ref_precision": "float32",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 15840,
+      "total_bytes_per_frame": 15888,
+      "mb_per_hour_30fps": 1715.904
+    },
+    {
+      "resolution": "1080p",
+      "width": 1920,
+      "height": 1080,
+      "blocks_per_subband": 1980,
+      "reference_values": 3960,
+      "ref_precision": "float16",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 7920,
+      "total_bytes_per_frame": 7968,
+      "mb_per_hour_30fps": 860.544
+    },
+    {
+      "resolution": "1080p",
+      "width": 1920,
+      "height": 1080,
+      "blocks_per_subband": 1980,
+      "reference_values": 3960,
+      "ref_precision": "int8",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 3960,
+      "total_bytes_per_frame": 4008,
+      "mb_per_hour_30fps": 432.864
+    },
+    {
+      "resolution": "4K",
+      "width": 3840,
+      "height": 2160,
+      "blocks_per_subband": 8040,
+      "reference_values": 16080,
+      "ref_precision": "float32",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 64320,
+      "total_bytes_per_frame": 64368,
+      "mb_per_hour_30fps": 6951.744
+    },
+    {
+      "resolution": "4K",
+      "width": 3840,
+      "height": 2160,
+      "blocks_per_subband": 8040,
+      "reference_values": 16080,
+      "ref_precision": "float16",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 32160,
+      "total_bytes_per_frame": 32208,
+      "mb_per_hour_30fps": 3478.464
+    },
+    {
+      "resolution": "4K",
+      "width": 3840,
+      "height": 2160,
+      "blocks_per_subband": 8040,
+      "reference_values": 16080,
+      "ref_precision": "int8",
+      "tchc_bytes_per_frame": 48,
+      "ref_bytes_per_frame": 16080,
+      "total_bytes_per_frame": 16128,
+      "mb_per_hour_30fps": 1741.824
+    }
+  ]
+}

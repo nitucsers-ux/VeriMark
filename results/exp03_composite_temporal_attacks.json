@@ -1,0 +1,64 @@
+{
+  "tag_bits": 64,
+  "transport": "side-channel manifest (tags not embedded)",
+  "authentic_false_break_rate": 0.0,
+  "authentic_frames_checked": 36,
+  "attacks": [
+    {
+      "attack": "insert_1frame",
+      "class": "elementary",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "delete_1frame",
+      "class": "elementary",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.6666666666666666
+    },
+    {
+      "attack": "reorder_5frames",
+      "class": "elementary",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "speed_1.5x",
+      "class": "elementary",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "insert_batch_4",
+      "class": "composite",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "delete_consecutive_5",
+      "class": "composite",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "speed_plus_reorder",
+      "class": "composite",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    },
+    {
+      "attack": "delete_plus_insert",
+      "class": "composite",
+      "CVR_percent": 100.0,
+      "n_sequences": 3,
+      "mean_localisation_error_frames": 0.0
+    }
+  ]
+}

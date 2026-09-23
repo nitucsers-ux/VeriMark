@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use VeriMark, please cite the paper below."
+title: "VeriMark: Semi-Fragile DWT-SVD Video Watermarking"
+authors:
+  - family-names: Yadav
+    given-names: Nitu
+    affiliation: "Indira Gandhi University, Meerpur"
+  - family-names: Sheoran
+    given-names: Savita
+    affiliation: "Indira Gandhi University, Meerpur"
+  - family-names: Yadav
+    given-names: Deepak
+    affiliation: "Indira Gandhi University, Meerpur"
+license: MIT
+repository-code: "https://github.com/nitucsers-ux/VeriMark"
+preferred-citation:
+  type: article
+  title: "Semi-Fragile DWT-SVD Video Watermarking for Proactive Deepfake Prevention and Real-Time Integrity Verification"
+  authors:
+    - family-names: Yadav
+      given-names: Nitu
+    - family-names: Sheoran
+      given-names: Savita
+    - family-names: Yadav
+      given-names: Deepak
+  journal: "PeerJ Computer Science"
+  year: 2026

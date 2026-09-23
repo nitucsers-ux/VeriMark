@@ -1,0 +1,64 @@
+{
+  "resampling_unit": "video",
+  "n_boot": 10000,
+  "intervals": [
+    {
+      "verifier": "no_FCM",
+      "metric": "TDA",
+      "unit": "video",
+      "point": 0.9333333333333333,
+      "lo": 0.7047598770377653,
+      "hi": 0.9666666666666667,
+      "n_videos": 30
+    },
+    {
+      "verifier": "no_FCM",
+      "metric": "FPR",
+      "unit": "video",
+      "point": 0.3,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_videos": 10
+    },
+    {
+      "verifier": "with_FCM",
+      "metric": "TDA",
+      "unit": "video",
+      "point": 0.9333333333333333,
+      "lo": 0.7047598770377653,
+      "hi": 0.9666666666666667,
+      "n_videos": 30
+    },
+    {
+      "verifier": "with_FCM",
+      "metric": "FPR",
+      "unit": "video",
+      "point": 0.3,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_videos": 10
+    }
+  ],
+  "paired": [
+    {
+      "metric": "TDA",
+      "comparison": "with_FCM - no_FCM",
+      "difference": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_value": 1.0,
+      "significant_005": false,
+      "n_pairs": 30
+    },
+    {
+      "metric": "FPR",
+      "comparison": "with_FCM - no_FCM",
+      "difference": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p_value": 1.0,
+      "significant_005": false,
+      "n_pairs": 10
+    }
+  ]
+}

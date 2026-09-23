@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verimark"
+version = "1.0.0"
+description = "Semi-fragile DWT-SVD video watermarking for proactive deepfake prevention"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Nitu Yadav", email = "nitu.cse.rs@igu.ac.in"},
+  {name = "Savita Sheoran"},
+  {name = "Deepak Yadav", email = "deepak.cse.rs@igu.ac.in"},
+]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "scipy>=1.9", "PyWavelets>=1.4"]
+
+[project.optional-dependencies]
+full = ["opencv-python-headless>=4.7", "torch>=2.0", "scikit-image>=0.20"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]

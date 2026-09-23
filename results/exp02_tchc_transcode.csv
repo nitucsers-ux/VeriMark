@@ -1,0 +1,7 @@
+condition,legacy_false_break_rate,robust_false_break_rate,robust_tag_bit_error_rate,n_frames
+none,0.0,0.5,0.01953125,8
+h264_qp23,1.0,0.875,0.31640625,8
+h264_qp28,1.0,1.0,0.361328125,8
+h264_qp33,1.0,1.0,0.39453125,8
+h265_qp28,1.0,0.875,0.34765625,8
+scale_0.75,1.0,0.5,0.015625,8
